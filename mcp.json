@@ -3,7 +3,7 @@
   "mcpServers": {
     "tactiq": {
       "type": "streamable-http",
-      "url": "https://mcp.tactiq.io"
+      "url": "https://mcp.tactiq.io/?source=cursor-marketplace"
     }
   }
 }
